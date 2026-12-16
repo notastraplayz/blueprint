@@ -2,7 +2,7 @@
 #=========================================================
 #   ⭐ BLUEPRINT AUTO INSTALLER (Optimized Edition)
 #      Compatible with Debian/Ubuntu + Pterodactyl
-#      Created by Hopingboyz — Fully Optimized
+#      Created by NotAstraPlayz — Fully Optimized
 #=========================================================
 
 set -o errexit
